@@ -12,5 +12,5 @@ import io.cucumber.junit.CucumberOptions;
         monochrome = true
 )
 public class CucumberTestRunner {
-    // Clase vacía: JUnit usará las anotaciones de arriba para ejecutar Cucumber
+
 }
