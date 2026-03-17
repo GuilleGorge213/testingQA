@@ -1,0 +1,38 @@
+-------------------------------------------------------------------------------
+Test set: com.example.runners.CucumberTestRunner
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 5.943 s <<< FAILURE! -- in com.example.runners.CucumberTestRunner
+Verificación de página web.Verificar el título de Example.com -- Time elapsed: 5.146 s <<< FAILURE!
+org.junit.ComparisonFailure: El título no coincide expected:<[Example Domain]> but was:<[paginanotificacionsecuritycert – Proyecto Neptuno]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at com.example.steps.ExampleSteps.el_titulo_de_la_pagina_deberia_ser(ExampleSteps.java:30)
+	at ✽.el título de la página debería ser "Example Domain"(file:///Users/o010879/Desktop/personal/testingQA/src/test/resources/features/example.feature:5)
+
+Búsqueda en Google.Buscar LinkedIn en Google -- Time elapsed: 0.569 s <<< ERROR!
+org.openqa.selenium.ElementNotInteractableException: 
+element not interactable
+  (Session info: chrome=145.0.7632.110)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [966bb8c6d9f90b642be287cafeeb7b2a, sendKeysToElement {id=f.326F2B46FEBF9F6305F322DB9D15622F.d.FB6174C63E867A501D61E93CB5EA9F61.e.9, value=[Ljava.lang.CharSequence;@56f521c6}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: /var/folders/dz/7skt8bx91_b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50014}, goog:processID: 24713, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:50014/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (966bb8c6d9f90b642be287cafeeb7b2a)] -> name: q]
+Session ID: 966bb8c6d9f90b642be287cafeeb7b2a
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:110)
+	at com.example.steps.ExampleSteps.busco_en_google(ExampleSteps.java:47)
+	at ✽.busco "LinkedIn" en Google(file:///Users/o010879/Desktop/personal/testingQA/src/test/resources/features/google_search.feature:5)
+
